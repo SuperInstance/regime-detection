@@ -1,0 +1,13 @@
+README.md
+pyproject.toml
+setup.py
+conservation_regime.egg-info/PKG-INFO
+conservation_regime.egg-info/SOURCES.txt
+conservation_regime.egg-info/dependency_links.txt
+conservation_regime.egg-info/requires.txt
+conservation_regime.egg-info/top_level.txt
+regime_detection/__init__.py
+regime_detection/detector.py
+regime_detection/graph_builder.py
+regime_detection/utils.py
+tests/test_detector.py
