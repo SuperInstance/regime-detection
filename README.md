@@ -91,3 +91,5 @@ Tests cover all 4 domains: finance, climate, social, protein.
 ## License
 
 MIT
+
+Part of the [SuperInstance OpenConstruct](https://github.com/SuperInstance/OpenConstruct) ecosystem.
